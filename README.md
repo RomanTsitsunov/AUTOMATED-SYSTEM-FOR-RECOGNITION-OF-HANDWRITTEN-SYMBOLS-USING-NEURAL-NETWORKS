@@ -8,7 +8,7 @@ A web application that recognizes Russian and English characters in images, buil
 
 ## Demo
 
-![Application interface: language selection, image upload and recognized Russian text](docs/app-demo.png)
+![Application interface: language selection, image upload and recognized Russian text](app-demo.png)
 
 The user picks a language, uploads an image and gets the recognized text. The interface is in Russian. The example above uses a printed page and shows typical errors: missed or confused characters and lost capitalization.
 
